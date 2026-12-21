@@ -18,7 +18,8 @@ sigma-dsa-cpp/
 │   ├── 20-BIT MANIPULATION/        # Ch 20: Bit Manipulation (1one–3three)
 │   ├── 21 OOPS/
 │   │   └── PART 1/                 # Ch 21: OOP Part 1 (A–G)
-│   └── 23 - RECURSION/             # Ch 23: Recursion Part 1 (A–H)
+│   ├── 23 - RECURSION/             # Ch 23: Recursion Part 1 (A–H)
+│   └── 25-DIVIDE AND CONQUER/      # Ch 25: Divide & Conquer (a–c)
 ├── RESOURCES/
 │   └── DSA NOTES FROM LINKDIN.pdf  # Reference DSA notes
 └── README.md
@@ -43,13 +44,13 @@ sigma-dsa-cpp/
 | Ch 20 | Bit Manipulation | `20-BIT MANIPULATION/` | 1one, 2two, 3three | ✅ Done |
 | Ch 21 | OOP Part 1 | `21 OOPS/PART 1/` | A, B, C, D, E, F, G | ✅ Done |
 | Ch 23 | Recursion Part 1 | `23 - RECURSION/` | A, B, C, D, E, F, G, H | ✅ Done |
+| Ch 25 | Divide & Conquer | `25-DIVIDE AND CONQUER/` | a, b, c | ✅ Done |
 
 ### 🔄 Upcoming (October–December 2026)
 
 | Chapter | Topic | Status |
 | :---: | :--- | :-: |
 | Ch 24 | Recursion Part 2 | 🔜 Next |
-| Ch 25 | Divide & Conquer | 🔜 |
 | Ch 26–27 | Time & Space Complexity | 🔜 |
 | Ch 28 | Backtracking | 🔜 |
 | Ch 29–30 | Linked Lists | 🔜 |
@@ -128,6 +129,13 @@ sigma-dsa-cpp/
 | `F.cpp` | Reverse array |
 | `G.cpp` | String palindrome check |
 | `H.cpp` | Binary search (recursive) |
+
+### `25-DIVIDE AND CONQUER/`
+| File | Topics Covered |
+| :--- | :--- |
+| `a.cpp` | Merge Sort |
+| `b.cpp` | Quick Sort |
+| `c.cpp` | Search in Rotated Sorted Array (recursive) |
 
 ---
 
