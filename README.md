@@ -20,7 +20,7 @@ sigma-dsa-cpp/
 │   │   └── PART 1/                 # Ch 21: OOP Part 1 (A–G)
 │   ├── 23 - RECURSION/             # Ch 23: Recursion Part 1 (A–H)
 │   └── 25-DIVIDE AND CONQUER/      # Ch 25: Divide & Conquer (a–c)
-│       └── ASSIGNMENT_QS/          # Assignment Q1–Q2
+│       └── ASSIGNMENT_QS/          # Assignment Q1–Q3
 ├── RESOURCES/
 │   └── DSA NOTES FROM LINKDIN.pdf  # Reference DSA notes
 └── README.md
@@ -45,7 +45,7 @@ sigma-dsa-cpp/
 | Ch 20 | Bit Manipulation | `20-BIT MANIPULATION/` | 1one, 2two, 3three | ✅ Done |
 | Ch 21 | OOP Part 1 | `21 OOPS/PART 1/` | A, B, C, D, E, F, G | ✅ Done |
 | Ch 23 | Recursion Part 1 | `23 - RECURSION/` | A, B, C, D, E, F, G, H | ✅ Done |
-| Ch 25 | Divide & Conquer | `25-DIVIDE AND CONQUER/` | a, b, c, ASSIGNMENT_QS/q1–q2 | ✅ Done |
+| Ch 25 | Divide & Conquer | `25-DIVIDE AND CONQUER/` | a, b, c, ASSIGNMENT_QS/q1–q3 | ✅ Done |
 
 ### 🔄 Upcoming (October–December 2026)
 
@@ -139,6 +139,7 @@ sigma-dsa-cpp/
 | `c.cpp` | Search in Rotated Sorted Array (recursive) |
 | `ASSIGNMENT_QS/q1.cpp` | Merge Sort on string array |
 | `ASSIGNMENT_QS/q2.cpp` | Majority Element (Boyer-Moore Voting) |
+| `ASSIGNMENT_QS/q3.cpp` | Count Inversions (Merge Sort) |
 
 ---
 
