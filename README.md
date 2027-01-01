@@ -19,14 +19,16 @@ sigma-dsa-cpp/
 │   ├── 21 OOPS/
 │   │   └── PART 1/                 # Ch 21: OOP Part 1 (A–G)
 │   ├── 23 - RECURSION/             # Ch 23: Recursion Part 1 (A–H)
-│   └── 25-DIVIDE AND CONQUER/      # Ch 25: Divide & Conquer (a–c)
-│       └── ASSIGNMENT_QS/          # Assignment Q1–Q3
+│   ├── 25-DIVIDE AND CONQUER/      # Ch 25: Divide & Conquer (a–c)
+│   │   └── ASSIGNMENT_QS/          # Assignment Q1–Q3
+│   ├── 28-BACKTRACKING/            # Ch 28: Backtracking (a–c, d_Nqueens)
+│   └── 29-LINKED_LIST/             # Ch 29: Linked Lists (a.cpp)
 ├── RESOURCES/
 │   └── DSA NOTES FROM LINKDIN.pdf  # Reference DSA notes
 └── README.md
 ```
 
-> ⚠️ LEETCODE/ is intentionally excluded — tracked in its own repo: [leetcode-cpp](https://github.com/Partha500/leetcode-cpp)
+> ⚠️ `LEETCODE/` and `COMMIT-45-DAY-CHALLENGE/` are intentionally excluded — tracked in their own repos: [leetcode-cpp](https://github.com/Partha500/leetcode-cpp) & [commit-45-day-challenge](https://github.com/Partha500/commit-45-day-challenge)
 
 ---
 
@@ -46,6 +48,8 @@ sigma-dsa-cpp/
 | Ch 21 | OOP Part 1 | `21 OOPS/PART 1/` | A, B, C, D, E, F, G | ✅ Done |
 | Ch 23 | Recursion Part 1 | `23 - RECURSION/` | A, B, C, D, E, F, G, H | ✅ Done |
 | Ch 25 | Divide & Conquer | `25-DIVIDE AND CONQUER/` | a, b, c, ASSIGNMENT_QS/q1–q3 | ✅ Done |
+| Ch 28 | Backtracking | `28-BACKTRACKING/` | a, b, c, d_Nqueens | ✅ Done |
+| Ch 29 | Linked Lists | `29-LINKED_LIST/` | a | 🔄 In Progress |
 
 ### 🔄 Upcoming (October–December 2026)
 
@@ -53,8 +57,7 @@ sigma-dsa-cpp/
 | :---: | :--- | :-: |
 | Ch 24 | Recursion Part 2 | 🔜 Next |
 | Ch 26–27 | Time & Space Complexity | 🔜 |
-| Ch 28 | Backtracking | 🔜 |
-| Ch 29–30 | Linked Lists | 🔜 |
+| Ch 30 | Linked Lists Part 2 | 🔜 |
 | Ch 31–33 | Stacks & Queues | 🔜 |
 | Ch 34–43 | Greedy, Trees, BSTs, Heaps, Hashing | 🔜 Nov |
 | Ch 44–57 | Tries, Graphs, DP, Segment Trees | 🔜 Dec |
@@ -140,6 +143,19 @@ sigma-dsa-cpp/
 | `ASSIGNMENT_QS/q1.cpp` | Merge Sort on string array |
 | `ASSIGNMENT_QS/q2.cpp` | Majority Element (Boyer-Moore Voting) |
 | `ASSIGNMENT_QS/q3.cpp` | Count Inversions (Merge Sort) |
+
+### `28-BACKTRACKING/`
+| File | Topics Covered |
+| :--- | :--- |
+| `a.cpp` | Backtracking on arrays (modify & revert on unwind) |
+| `b.cpp` | Print all subsets of a string (include / exclude) |
+| `c.cpp` | Print all permutations of a string |
+| `d_Nqueens.cpp` | N-Queens solver (count all solutions + `solveOne` snippet) |
+
+### `29-LINKED_LIST/`
+| File | Topics Covered |
+| :--- | :--- |
+| `a.cpp` | Singly Linked List (`Node`, `List`: `push_front`, `push_back`, `insert_Mid`, `pop_front`, `pop_back`, `search`, `recursive_Search`, `reverse`, `getSize`, `remove`) |
 
 ---
 

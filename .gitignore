@@ -4,8 +4,9 @@
 *.out
 *.obj
 
-# Exclude LEETCODE folder — tracked in its own repo
+# Exclude nested standalone repos — tracked separately
 LEETCODE/
+COMMIT-45-DAY-CHALLENGE/
 
 # OS files
 .DS_Store

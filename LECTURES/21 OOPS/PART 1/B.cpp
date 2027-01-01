@@ -14,8 +14,8 @@ public :
       Car(string namevalue , string colorvalue){
         cout << "constructor is called . object being created...\n";
         cout << "constructer with params" << endl;
-        this -> name = namevalue;
-        color = colorvalue ;
+        this -> name = namevalue; // this referes to the c1 object 
+        color = colorvalue ; // we use this in wehn both the parameter and the props has same name otherwise no need to use it 
 
       }
 
